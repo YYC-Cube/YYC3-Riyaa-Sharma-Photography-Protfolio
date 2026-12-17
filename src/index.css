@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Space Grotesk', sans-serif;
+}
+
+@keyframes lens-pulse {
+  0% { transform: scale(1); opacity: .85; }
+  85%, 100% { transform: scale(1.13); opacity: 0; }
+}
+
+@keyframes ticker {
+  to { transform: translateX(-50%); }
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+    scrollbar-gutter: stable;
+  }
+
+  body { background: #0b0b14; }
+  button { cursor: pointer; }
+
+  [data-theme] {
+    --bg: #0b0b14;
+    --surface: #161628;
+    --accent-1: #7c3aed;
+    --accent-2: #ff3d9a;
+    --accent-3: #22d3ee;
+    --text: #f5f5ff;
+    --muted: #c1b9cf;
+    --signal: #ff73b4;
+    --on-signal: #190919;
+    --headline: #d6a6ff;
+    --line: #433951;
+    --glass: #21172b66;
+    --header: #100e1ae8;
+    --hero-glow: #57277c76;
+    --cursor-glow: #7c3aed33;
+    --grid: #c8a1f012;
+  }
+
+  [data-theme='sunset'] {
+    --bg: #14110f;
+    --surface: #231c17;
+    --accent-1: #ff7a1a;
+    --accent-2: #e11d74;
+    --accent-3: #fff1e0;
+    --text: #fff1e0;
+    --muted: #e4cdbd;
+    --signal: #ff9a58;
+    --on-signal: #261308;
+    --headline: #ffad77;
+    --line: #5c3f35;
+    --glass: #35241b77;
+    --header: #1d1511ec;
+    --hero-glow: #a0372970;
+    --cursor-glow: #e11d7431;
+    --grid: #ffd5ad16;
+  }
+
+  [data-theme='mint'] {
+    --bg: #f4f1ea;
+    --surface: #ffffff;
+    --accent-1: #0f3d2e;
+    --accent-2: #c6f432;
+    --accent-3: #ff6b4a;
+    --text: #0f3d2e;
+    --muted: #315448;
+    --signal: #0f3d2e;
+    --on-signal: #f2ffcd;
+    --headline: #285b32;
+    --line: #9caea0;
+    --glass: #fffdf6b6;
+    --header: #f4f1eae9;
+    --hero-glow: #c6f43289;
+    --cursor-glow: #ff6b4a28;
+    --grid: #0f3d2e12;
+  }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

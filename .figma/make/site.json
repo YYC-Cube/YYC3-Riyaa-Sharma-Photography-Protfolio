@@ -1,0 +1,11 @@
+{
+  "title": "Riyaa Sharma photography protfolio",
+  "description": "Explore creator Riya Sharma’s reels, brand shoots, and social media services, then connect to plan a polished campaign that grows your audience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

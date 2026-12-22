@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-65%25-green)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 社交媒体创作者作品集：Hero 卷轴、作品筛选（Reels/Brand/Travel/People）、流程幕后、卷轴墙与联系方式，快门音效（WebAudio 回退）与三主题切换。基于 React 19 + framer-motion 15 + Vite 8 + Tailwind CSS 4，内容与代码分离（`src/content.ts`）。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 

@@ -1,11 +1,15 @@
 {
-  "title": "Riyaa Sharma photography protfolio",
-  "description": "Explore creator Riya Sharma’s reels, brand shoots, and social media services, then connect to plan a polished campaign that grows your audience.",
+  "title": "Riya Sharma · YYC³ 摄影作品集",
+  "description": "摄影师 Riya Sharma 的作品集，展示短片、品牌拍摄与社交媒体服务。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }

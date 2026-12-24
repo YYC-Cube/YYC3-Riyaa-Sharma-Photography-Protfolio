@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "keywords": ["yyc3-riyaa-sharma-photography-protfolio", "ai-family", "coverage-gated", "gallery", "photography", "portfolio", "showcase", "typescript", "yanyucloudcube", "yyc3"],
   "scripts": {
     "dev": "vite",
     "build": "vite build",
